@@ -1,11 +1,7 @@
 # Projektplan
 
-## 1. Projektbeskrivning
+## Projektbeskrivning
+En forumsida där man kan logga in, göra inlägg, kommentera inlägg, upvote:a eller downvote:a, sortera mellan t.ex "mest gillade". Inläggen ska åtminstone kunna ha text, vet inte om jag kan fixa bilder dock. Den ska ha en profilsida där man kan se alla inlägg från just den användaren.
 
-## 2. Vyer (sidor)
 
-## 3. Funktionalitet (med sekvensdiagram)
-
-## 4. Arkitektur (Beskriv filer och mappar)
-
-## 5. (Databas med ER-diagram)
+## Arkitektur (Beskriv filer och mappar)
