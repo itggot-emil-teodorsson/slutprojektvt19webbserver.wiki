@@ -1,3 +1,15 @@
+# 11/4-19
+
+## Vad har du gjort?
+Jag har beskrivit min mappstruktur och skissat ER-diagram.
+
+## Vilka problem stötte du på?
+Det var lite svårt att förstå hur programmet som skapade ER-diagram fungerade, men get gick tillslut.
+
+## Vad ska du göra nästa gång?
+Jag ska börja börja att programmera applikationen.
+
+
 # 4/4-19
 
 ## Vad har du gjort?
