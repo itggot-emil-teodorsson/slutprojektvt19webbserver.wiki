@@ -4,7 +4,7 @@
 Jag har beskrivit min mappstruktur och skissat ER-diagram.
 
 ## Vilka problem stötte du på?
-Det var lite svårt att förstå hur programmet som skapade ER-diagram fungerade, men get gick tillslut.
+Det var lite svårt att förstå hur programmet som skapade ER-diagram fungerade, men det gick tillslut.
 
 ## Vad ska du göra nästa gång?
 Jag ska börja börja att programmera applikationen.
