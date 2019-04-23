@@ -1,3 +1,15 @@
+# 23/4-19
+
+## Vad har du gjort?
+Jag har börjat med första sidan, bara basic-strukturen, och så har jag gjort mestadels av login- och registreringssystemet.
+
+## Vilka problem stötte du på?
+Det är alltid lite jobbigt att börja på ett nytt projekt, och det tar ett litet tag innan man kommer in i det. Det var lite svårt att få MVC-strukturen att fungera, eftersom man måste kalla på funktioner från en annan ruby-fil, och jag är inte så van vid det. Men efter lite strul så fick jag pli på det.
+
+## Vad ska du göra nästa gång?
+Jag ska slipa färdigt på login- och registreringssystemet, sedan ska jag gå vidare och göra inläggsfunktionen, tror jag.
+
+
 # 11/4-19
 
 ## Vad har du gjort?
