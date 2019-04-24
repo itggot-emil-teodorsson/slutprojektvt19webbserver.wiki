@@ -1,3 +1,15 @@
+# 24/4-19
+
+## Vad har du gjort?
+Jag började med att göra så att du måste skriva in ditt lösenord två gånger när du registrerar dig. Jag skapade även ett felmeddelande om man försöker registrera sig med ett användarnamn som redan är använt. Sedan så gjorde jag så att man kan se sitt användarnamn i headern om man är inloggad, och jag gjorde även så att man kan logga ut. Sedan så gick jag över och började på inläggs-funktionen. Jag skapade sidan och gjorde så att bara inloggade kan komma in på den delsidan, och sedan gjorde jag även så att man kan se alla inlägg ifrån startsidan.
+
+## Vilka problem stötte du på?
+Det fanns många småproblem, men det största var nog problemen som jag fick när jag försökte göra så att man ska kunna se sitt användarnamn i headern när man är inloggad. Detta är eftersom headern ligger i layout-filen och när jag läser in vilken användare som är inloggad, så gör jag det utifrån index-filen och det funkar inte om jag gör det utifrån layout-filen. Detta innebär att jag skulle behöva läsa in det varenda gång man går in på en ny delsida, t.ex skapa-inläggs sidan, och det verkar väldigt krångligt. Så för tillfället ligger den i index-filen, så att man bara kan se den där, och jag får lösa det med lite hjälp från lärare.
+
+## Vad ska du göra nästa gång?
+Jag ska göra så att man ska kunna upvote:a inlägg, och möjligtvis börja göra så att man ska kunna visa inlägg separat.
+
+
 # 23/4-19
 
 ## Vad har du gjort?
