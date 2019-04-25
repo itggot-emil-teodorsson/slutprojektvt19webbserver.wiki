@@ -1,3 +1,15 @@
+# 25/4-19
+
+## Vad har du gjort?
+Jag löste problemet med användarnamnet i headern genom att göra en ny header i index över den i layout, så nu kan man bara se det från index-sidan. Jag började och kom ganska långt på sidan där man kan visa individuella inlägg.
+
+## Vilka problem stötte du på?
+Det var lite svårt med de dynamiska routsen som behövs för att effektivt kunna visa alla inlägg separat, men jag fick lite hjälp av en kompis, så det löste sig tillslut.
+
+## Vad ska du göra nästa gång?
+Jag ska göra klart separata-inlägg sidan och sedan tror jag att jag ska göra upvote-funktionen.
+
+
 # 24/4-19
 
 ## Vad har du gjort?
