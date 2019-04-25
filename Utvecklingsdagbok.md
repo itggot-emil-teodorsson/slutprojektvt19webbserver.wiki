@@ -2,12 +2,13 @@
 
 ## Vad har du gjort?
 Jag löste problemet med användarnamnet i headern genom att göra en ny header i index över den i layout, så nu kan man bara se det från index-sidan. Jag började och kom ganska långt på sidan där man kan visa individuella inlägg.
+Senare under dagen så fortsatte jag med individuella inlägg sidan och man kan nu se texten och vem som har lagt upp den.
 
 ## Vilka problem stötte du på?
-Det var lite svårt med de dynamiska routsen som behövs för att effektivt kunna visa alla inlägg separat, men jag fick lite hjälp av en kompis, så det löste sig tillslut.
+Det var lite svårt med de dynamiska routsen som behövs för att effektivt kunna visa alla inlägg separat, men jag fick lite hjälp av en kompis, så det löste sig tillslut. Det var också struligt med separata-inlägg-sidan. Eftersom den använder sig av dynamiska routes så trodde koden att en del av adressen till sidan var en del av länken till css:n, så css koden funkade därför inte på den sidan. Det tog ett tag att lista ut att det var det som var problemet och det enda man var tvungen att göra var att vara mer specifik med länkningen till css:n, d.v.s skriva "../css/main.css" inte bara "css/main.css".
 
 ## Vad ska du göra nästa gång?
-Jag ska göra klart separata-inlägg sidan och sedan tror jag att jag ska göra upvote-funktionen.
+Jag tror att jag ska börja med att göra upvote/downvote-funktionen, och sedan redigera och ta bort funktionerna.
 
 
 # 24/4-19
