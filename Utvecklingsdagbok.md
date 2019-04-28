@@ -1,3 +1,15 @@
+# 28/4-19
+
+## Vad har du gjort?
+Jag gjorde om min mappstruktur lite eftersom jag kom på att jag skulle ha med bilder på min sida. Sedan så gjorde jag så att man kan up/downvote:a ett inlägg genom att tycka på + eller - på sidan.
+
+## Vilka problem stötte du på?
+Jag skulle från början haft pilar som representerade up- eller downvoteringen men bilderna visades inte på sidan. Div:en var där, så det var inget fel på css:n. Jag antar att det har någonting med att bilden ska ligga i en dynamisk route, eftersom jag hade ett liknande problem med min css-länkning på de routs:en. Det var även lite problem med hur jag skulle göra så att man kom tillbaka till det individuella inlägget efter att man hade tryckt på upvote-knappen och routen hade gjort sitt. Det funkade inte att lägga in symbolen för post-id:t i redirecten, eftersom att den då trodde att det var själva texten och inte vad som fanns i symbolen. Tillslut, efter lite sökande på internet, så fick jag reda på att man kunde skriva "redirect back" för att komma till sidan som man precis var på. Detta löste mitt problem och jag hade nu ett fungerande up-/downvote system.
+
+## Vad ska du göra nästa gång?
+Jag ska möjligtvis lägga till en gräns för hur många upvotes eller downvotes man kan göra, så att man bara kan göra ett per konto. Om jag inte gör det, eller hinner klart med det, så ska jag börja på redigera och ta bort funktionerna.
+
+
 # 25/4-19
 
 ## Vad har du gjort?
