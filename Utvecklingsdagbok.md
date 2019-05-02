@@ -1,3 +1,15 @@
+# 2/5-19
+
+## Vad har du gjort?
+Jag gjorde så att man kan se upvotesarna på inläggen från startsidan och även upvote:a eller downvote:a därifrån. Jag har även gjort både redigera- och ta bort-funktionerna, så att man kan redigera och ta bort inlägg som man själv har skapat.
+
+## Vilka problem stötte du på?
+Jag var tvungen att ändra min upvote/downvote funktion lite, eftersom man inte hade ett post id på samma sätt från startsidan som när man visade dem individuellt. Sedan så var det ganska straight forward att göra redigera och ta bort funktionerna.
+
+## Vad ska du göra nästa gång?
+Vi får se om det blir en nästa gång, men om det blir det så ska jag troligtvis göra så att man kan kommentera på inläggen.
+
+
 # 28/4-19
 
 ## Vad har du gjort?
