@@ -1,3 +1,15 @@
+# 9/5-19
+
+## Vad har du gjort?
+Jag har påbörjat dokumentationsarbetet.
+
+## Vilka problem stötte du på?
+Det var lite klurigt att veta exakt hur man skulle skriva och vad som var relevant, men jag tror att jag har fattat det.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta dokumentera och kanske även börja jobba på komplettering.
+
+
 # 2/5-19
 
 ## Vad har du gjort?
