@@ -1,3 +1,15 @@
+# 16/5-19
+
+## Vad har du gjort?
+Jag hade betygssamtal och började med att försöka få bort alla sessions från min model.
+
+## Vilka problem stötte du på?
+Det var svårt att veta hur man skulle få bort alla sessions, men efter betygssamtalet så fattade jag.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta med att få bort sessions från min model.
+
+
 # 9/5-19
 
 ## Vad har du gjort?
