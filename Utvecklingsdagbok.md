@@ -1,3 +1,15 @@
+# 22/5-19
+
+## Vad har du gjort?
+Jag har gjort resten av all den komplettering jag behövde göra. Jag dokumenterade alla mina funktioner och routes, jag gjorde en många till många relation i min databas, jag tog bort all sessions från min model och jag gjorde så att man inte kan registrera ett konto utan att fylla i några registreringsfält.
+
+## Vilka problem stötte du på?
+De flesta problemen jag stötte på var när jag skulle få bort alla sessions ifrån min model, eftersom jag hade ganska många variabler som använde sig av sessions, men det mesta gick att lösa med params istället.
+
+## Vad ska du göra nästa gång?
+Förhoppningsvis blir det ingen nästa gång, då jag har gjort klart allt jag behöver innan slutbedömningen.
+
+
 # 16/5-19
 
 ## Vad har du gjort?
